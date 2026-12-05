@@ -116,7 +116,7 @@
    "comment": ""
   },
   "sequel_date": "",
-  "progress_chapter": "245",
+  "progress_chapter": "246",
   "progress_episode": "",
   "anime_overall_note": null,
   "suivi": {
@@ -126,8 +126,8 @@
    "ntfy_topic": null,
    "source_used": "mangadex_fr",
    "mangadex_id": "87ffa375-bd2c-49ba-ba0c-6d78ea07c342",
-   "last_notified_chapter": "247",
-   "dernier_chapitre_notifie": "247"
+   "last_notified_chapter": "245",
+   "dernier_chapitre_notifie": "245"
   },
   "suivi_anime": {
    "notification_mode": "disabled",
@@ -275,8 +275,8 @@
    "derniere_verification": "2026-12-05T18:14:58.870Z",
    "ntfy_topic": null,
    "source_used": "mangadex_fr",
-   "last_notified_chapter": "1200",
-   "dernier_chapitre_notifie": "1200",
+   "last_notified_chapter": "1199",
+   "dernier_chapitre_notifie": "1199",
    "mangadex_id": "a1c7c817-4e59-43b7-9365-09675a149a6f"
   },
   "suivi_anime": {
@@ -7142,8 +7142,8 @@
    "derniere_verification": "2026-12-05T18:14:59.646Z",
    "ntfy_topic": null,
    "source_used": "mangadex_en",
-   "last_notified_chapter": "50",
-   "dernier_chapitre_notifie": "50",
+   "last_notified_chapter": "49",
+   "dernier_chapitre_notifie": "49",
    "mangadex_id": "c4ca02fb-8378-433b-8049-fbbea5d25cba"
   },
   "suivi_anime": {
