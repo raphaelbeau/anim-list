@@ -1706,7 +1706,7 @@
   },
   "sequel_date": "",
   "progress_chapter": "",
-  "progress_episode": "film1",
+  "progress_episode": "S4",
   "anime_overall_note": null,
   "suivi": {
    "suivi_actif": false,
@@ -1727,7 +1727,8 @@
    "last_notified_episode": null,
    "last_check": null,
    "ntfy_topic": null
-  }
+  },
+  "image_url": ""
  },
  {
   "id": "imp-36-mha",
