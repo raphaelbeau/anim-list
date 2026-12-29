@@ -7,7 +7,7 @@
   "lang": "vo",
   "fmt": "serie",
   "anime_url": "https://v6.voiranime.com/anime/fuufu-ijou-koibito-miman/",
-  "scan_url": "https://comix.to/title/zq1d5-fuufu-ijou-koibito-miman",
+  "scan_url": "https://m.scan-manga.com/5947-52845/Fuufu-Ijou-Koibito-Miman.html",
   "anime_status": "fini",
   "manga_status": "en_cours",
   "anime_seasons": [
@@ -44,7 +44,8 @@
    "last_notified_episode": null,
    "last_check": null,
    "ntfy_topic": null
-  }
+  },
+  "image_url": ""
  },
  {
   "id": "imp-1-ao-no-hako",
