@@ -28,7 +28,7 @@
   "suivi": {
    "suivi_actif": true,
    "dernier_chapitre_paru": "81",
-   "derniere_verification": "2026-12-29T11:23:53.131Z",
+   "derniere_verification": "2026-12-29T18:57:54.443Z",
    "ntfy_topic": null,
    "source_used": "mangadex_fr",
    "mangadex_id": "b4c93297-b32f-4f90-b619-55456a38b0aa",
@@ -127,7 +127,7 @@
   "suivi": {
    "suivi_actif": true,
    "dernier_chapitre_paru": "247",
-   "derniere_verification": "2026-12-29T11:23:54.022Z",
+   "derniere_verification": "2026-12-29T18:57:54.888Z",
    "ntfy_topic": null,
    "source_used": "mangadex_fr",
    "mangadex_id": "87ffa375-bd2c-49ba-ba0c-6d78ea07c342",
@@ -179,7 +179,7 @@
   "suivi": {
    "suivi_actif": true,
    "dernier_chapitre_paru": "199",
-   "derniere_verification": "2026-12-29T11:23:54.309Z",
+   "derniere_verification": "2026-12-29T18:57:55.161Z",
    "ntfy_topic": null,
    "source_used": "mangadex_en",
    "last_notified_chapter": 199,
@@ -277,7 +277,7 @@
   "suivi": {
    "suivi_actif": true,
    "dernier_chapitre_paru": "1202",
-   "derniere_verification": "2026-12-29T11:23:54.548Z",
+   "derniere_verification": "2026-12-29T18:57:55.400Z",
    "ntfy_topic": null,
    "source_used": "mangadex_fr",
    "last_notified_chapter": "1202",
@@ -1017,7 +1017,7 @@
    "season_status": "NOT_YET_RELEASED",
    "last_notified_season": 2,
    "last_notified_episode": null,
-   "last_check": "2026-12-29T11:23:56.144Z",
+   "last_check": "2026-12-29T18:57:57.073Z",
    "ntfy_topic": null
   }
  },
@@ -3209,7 +3209,7 @@
   "suivi": {
    "suivi_actif": true,
    "dernier_chapitre_paru": "5",
-   "derniere_verification": "2026-12-29T11:23:55.210Z",
+   "derniere_verification": "2026-12-29T18:57:56.095Z",
    "ntfy_topic": null,
    "source_used": "mangadex_en",
    "mangadex_id": "b5ceba59-69c4-4cd7-b866-e26c6f6c512a",
@@ -6690,7 +6690,7 @@
    "season_status": "FINISHED",
    "last_notified_season": 2,
    "last_notified_episode": null,
-   "last_check": "2026-12-29T11:23:56.362Z",
+   "last_check": "2026-12-29T18:57:57.287Z",
    "ntfy_topic": null
   }
  },
@@ -7159,7 +7159,7 @@
   "suivi": {
    "suivi_actif": true,
    "dernier_chapitre_paru": "51.5",
-   "derniere_verification": "2026-12-29T11:23:55.507Z",
+   "derniere_verification": "2026-12-29T18:57:56.422Z",
    "ntfy_topic": null,
    "source_used": "mangadex_en",
    "last_notified_chapter": "51.5",
@@ -7211,7 +7211,7 @@
   "suivi": {
    "suivi_actif": true,
    "dernier_chapitre_paru": "91",
-   "derniere_verification": "2026-12-29T11:23:55.825Z",
+   "derniere_verification": "2026-12-29T18:57:56.715Z",
    "ntfy_topic": null,
    "source_used": "mangadex_fr",
    "last_notified_chapter": "91",
